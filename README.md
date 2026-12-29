@@ -1,5 +1,7 @@
 # Evaluating Retrieval Strategies and Citation Faithfulness in RAG Systems for Academic Research
 
+> **Quickly reproduce the retrieval tables:** From the repository root, run `python evaluate_final_retrieval.py` and `python evaluate_grade2_sensitivity.py`. These two evaluators use the Python standard library only (Python 3.10+); no database, Gemini API key, NumPy, or other third-party package is required.
+
 > **Study summary.** On 644,004 arXiv abstracts and 40 queries, dense and hybrid retrieval both improved Recall@5 and nDCG@5 over BM25 in paired comparisons. Hybrid retrieval did not show a reliable advantage over dense retrieval, and reranking did not show a reliable gain over hybrid retrieval. In 20 generated answers, 130 of 133 claims were judged fully supported, three partially supported and none unsupported; the annotations were AI-assisted and reviewed by one researcher. In a separate ten-question test, the model acknowledged missing target-specific details in all ten cases when explicitly instructed to abstain.
 
 ## Project overview
@@ -167,7 +169,9 @@ Relevance grades:
 | 1 | Partially relevant | Relevant |
 | 2 | Directly relevant | Relevant |
 
-The initial relevance assessments were AI-assisted and then manually reviewed and accepted by one researcher.
+The initial relevance assessments were AI-assisted. One researcher reviewed all 548 query–paper pairs and accepted the first-pass grades. This was a single-researcher review, not independent double annotation.
+
+**Annotation-record limitation:** the committed `final_annotation_sheet_ai_judged.csv` retains one `relevance_grade` column per pair. It does not contain a separate researcher grade, a per-pair record of whether the first-pass grade was changed, or an item-level researcher review log. The researcher review took place, but the saved file cannot reconstruct the individual review actions or provide an auditable before-and-after history. The `ai_judged` filename is retained to make the AI-assisted first-pass origin clear.
 
 Because this is a pooled evaluation, the judged relevant set may omit relevant papers that none of the systems retrieved into the pool. Recall is therefore **pooled Recall@5**, not recall over every relevant paper in the full 644,004-document corpus.
 
@@ -323,7 +327,7 @@ Key figures:
 
 These findings indicate high support within this small sample and under the abstract-only evidence boundary. They do not establish that the generated answers are objectively true, that the cited full papers support every statement, or that the same rate would hold for other models, corpora or query sets.
 
-The annotations were reviewed by one researcher. No independent second annotator was used, so inter-annotator agreement statistics such as Cohen's kappa are not reported. Of the 20 answers, 17 contained only fully supported claims; the other three answers (Q001, Q014 and Q025) each contained one partially supported claim.
+The annotations were reviewed by one researcher. No independent second annotator was used, so inter-annotator agreement statistics such as Cohen's kappa are not reported. The saved claim-annotation workbook contains repeated reviewer-note text rather than 133 distinct, item-specific rationales. The grades are retained, but those repeated notes should not be read as independent explanations for every claim. No retrospective reviewer rationales have been invented or backfilled. Of the 20 answers, 17 contained only fully supported claims; the other three answers (Q001, Q014 and Q025) each contained one partially supported claim.
 
 ## Supplementary abstention experiment
 
@@ -424,7 +428,9 @@ The experiments were developed on Windows using a Python virtual environment and
 
 ### Reproducing the saved evaluation results
 
-The repository includes the final retrieval outputs, relevance annotations, query/pool records and answer-level RQ2/abstention records. To recompute the reported retrieval metrics from those saved experiment artifacts, install the Python dependencies and run the two evaluation scripts below. This evaluation-only workflow does **not** require rebuilding the 644,004-paper database, recreating embeddings or making Gemini API calls.
+The repository includes the final retrieval outputs, relevance annotations, query/pool records and answer-level RQ2/abstention records. From the repository root, run the two evaluation scripts below to recompute the primary and strict grade-2 retrieval metrics from those saved artifacts. Both scripts use only Python's standard library (Python 3.10+). No `pip install`, database, embedding model, BM25 index, Gemini API key or network access is required for this evaluation-only check. In particular, NumPy is not required by either evaluator.
+
+This verifies the metrics from the **saved retrieval outputs**. It does not rebuild the corpus or independently rerun the retrieval systems.
 
 ```bash
 python evaluate_final_retrieval.py
@@ -459,7 +465,11 @@ Re-running the four-system retrieval benchmark requires more than the committed 
 - The BM25 index built over the same corpus.
 - The model files/configurations required for embedding and cross-encoder reranking.
 
-The large corpus, embeddings and built BM25/vector indexes are intentionally excluded from Git. The repository includes corpus filtering, database schema/ingestion, embedding import and retrieval scripts, but it does not provide a one-command bootstrap that downloads the data and constructs every large index on a fresh machine. Those external data and index prerequisites must be prepared before running `run_final_retrieval.py`.
+The large corpus, embedding shards and built BM25/vector indexes are intentionally excluded from Git. The retained scripts cover corpus filtering (`filter_dataset.py`), database schema setup (`create_schema.py`), paper ingestion (`ingest_papers.py`) and import of already-generated embedding shards (`import_embeddings.py`). Importing embeddings is not the same as generating them.
+
+**Full-rebuild limitation:** the public repository does not currently include (1) the script/notebook that generates BGE embeddings for all 644,004 abstracts, (2) the script or exact build command used to construct the `bm25s` index, or (3) the SQL/command used to create the final pgvector HNSW index with its recorded settings. The final database, BM25 index and embedding files were prepared outside the retained, version-controlled workflow. As a result, a fresh user cannot reproduce the complete raw-dataset-to-index build from this repository alone, and `run_final_retrieval.py` must not be described as a self-contained rebuild command.
+
+To close this gap, the original embedding-generation notebook/script, BM25 index-building code/command and HNSW index-creation SQL/command must be recovered, added and tested. Until those original build steps are added, the reproducibility claim is limited to recomputing the saved evaluation tables and inspecting the committed experiment evidence; a full infrastructure rebuild is not yet supported.
 
 The retained final workflow scripts are:
 
