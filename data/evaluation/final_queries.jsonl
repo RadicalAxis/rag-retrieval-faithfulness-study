@@ -1,0 +1,40 @@
+{"query_id":"Q001","query_type":"direct","query":"How does knowledge distillation transfer predictive behaviour from a large teacher network to a smaller student network?"}
+{"query_id":"Q002","query_type":"direct","query":"How do graph neural networks aggregate information from a node's neighbours to update its representation?"}
+{"query_id":"Q003","query_type":"direct","query":"How does dropout reduce overfitting during the training of deep neural networks?"}
+{"query_id":"Q004","query_type":"direct","query":"How do diffusion models generate images through a sequence of denoising steps?"}
+{"query_id":"Q005","query_type":"direct","query":"What role does batch normalization play in stabilizing and accelerating neural network training?"}
+{"query_id":"Q006","query_type":"direct","query":"How do masked language models learn contextual representations by predicting masked tokens?"}
+{"query_id":"Q007","query_type":"direct","query":"How does federated learning train a shared model without collecting raw training data centrally?"}
+{"query_id":"Q008","query_type":"direct","query":"How do adversarial examples cause image classifiers to make incorrect predictions?"}
+{"query_id":"Q009","query_type":"direct","query":"How does beam search select sequences during neural text generation?"}
+{"query_id":"Q010","query_type":"direct","query":"How do vision-language models align image features with text representations?"}
+{"query_id":"Q011","query_type":"conceptual","query":"Why can self-supervised learning produce useful representations when labelled training data is scarce?"}
+{"query_id":"Q012","query_type":"conceptual","query":"Why can repeated message passing make node representations in a graph neural network become too similar?"}
+{"query_id":"Q013","query_type":"conceptual","query":"How can highly overparameterized neural networks still generalize to examples they were not trained on?"}
+{"query_id":"Q014","query_type":"conceptual","query":"Why does a model trained on one data distribution often lose accuracy when evaluated on data from a different distribution?"}
+{"query_id":"Q015","query_type":"conceptual","query":"How does catastrophic forgetting arise when a neural network learns new tasks sequentially?"}
+{"query_id":"Q016","query_type":"conceptual","query":"Why can contrastive learning discover semantic structure without requiring class labels?"}
+{"query_id":"Q017","query_type":"conceptual","query":"How can uncertainty estimation help identify predictions that a machine learning model should not be trusted to make?"}
+{"query_id":"Q018","query_type":"conceptual","query":"Why can class imbalance lead a classifier to perform well on common classes but poorly on rare classes?"}
+{"query_id":"Q019","query_type":"conceptual","query":"How can sparse attention reduce the computational cost of processing long input sequences?"}
+{"query_id":"Q020","query_type":"conceptual","query":"Why can a retrieval-augmented language model still generate claims that are not supported by its retrieved documents?"}
+{"query_id":"Q021","query_type":"vague","query":"What makes a neural network robust when the input data changes?"}
+{"query_id":"Q022","query_type":"vague","query":"How can a model adapt to a new task when only a small amount of task-specific data is available?"}
+{"query_id":"Q023","query_type":"vague","query":"What happens when a model learns shortcuts instead of the underlying task?"}
+{"query_id":"Q024","query_type":"vague","query":"How should a learning system deal with noisy or incomplete labels?"}
+{"query_id":"Q025","query_type":"vague","query":"Can a model explain why it made a particular prediction?"}
+{"query_id":"Q026","query_type":"vague","query":"How can machine learning models become more efficient without losing too much accuracy?"}
+{"query_id":"Q027","query_type":"acronym_heavy","query":"How do DPO and PPO differ when optimizing LLM behaviour using human preference data?"}
+{"query_id":"Q028","query_type":"acronym_heavy","query":"How do MoE architectures use gating networks to route tokens across multiple expert subnetworks?"}
+{"query_id":"Q029","query_type":"acronym_heavy","query":"How do CLIP-style contrastive objectives align ViT image embeddings with text-encoder embeddings?"}
+{"query_id":"Q030","query_type":"acronym_heavy","query":"How do RAG systems combine BM25, DPR and cross-encoder reranking to retrieve evidence for question answering?"}
+{"query_id":"Q031","query_type":"acronym_heavy","query":"How do GCN, GAT and GraphSAGE differ in the message-passing operations used to update node representations?"}
+{"query_id":"Q032","query_type":"acronym_heavy","query":"How does SAM, the Segment Anything Model, use prompts to perform image segmentation on unfamiliar objects?"}
+{"query_id":"Q033","query_type":"multi_topic","query":"How can knowledge graphs, graph neural networks and large language models work together to answer multi-hop questions?"}
+{"query_id":"Q034","query_type":"multi_topic","query":"How do data augmentation, domain adaptation and self-supervised pretraining improve image recognition when training and test images differ?"}
+{"query_id":"Q035","query_type":"multi_topic","query":"How do tokenization, positional information and causal masking jointly shape autoregressive language modelling?"}
+{"query_id":"Q036","query_type":"multi_topic","query":"How do retrieval depth, cross-encoder reranking and context-window size affect the quality of retrieval-augmented generation?"}
+{"query_id":"Q037","query_type":"multi_topic","query":"How do pruning, quantization and knowledge distillation trade off model size, inference latency and predictive accuracy?"}
+{"query_id":"Q038","query_type":"multi_topic","query":"How do diffusion denoising, classifier-free guidance and text encoders interact in text-to-image generation?"}
+{"query_id":"Q039","query_type":"multi_topic","query":"How do multi-agent reinforcement learning, centralized training and decentralized execution support cooperative behaviour among agents?"}
+{"query_id":"Q040","query_type":"multi_topic","query":"How do neural radiance fields, 3D Gaussian splatting and novel-view synthesis approaches reconstruct a 3D scene from images?"}

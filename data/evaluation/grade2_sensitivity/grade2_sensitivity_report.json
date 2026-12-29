@@ -1,0 +1,533 @@
+{
+  "title": "Relevance-threshold sensitivity analysis",
+  "query_count": 40,
+  "judged_query_paper_pairs": 548,
+  "grade_counts": {
+    "0": 23,
+    "1": 71,
+    "2": 454
+  },
+  "grade_2_share": 0.8284671532846716,
+  "definitions": {
+    "pooled_grade_1_or_2": {
+      "relevant": "Grades 1 and 2",
+      "ndcg_gain": "2^grade - 1",
+      "recall_denominator": "All grade-1 and grade-2 papers in the judged pool for that query."
+    },
+    "strict_grade_2_only": {
+      "relevant": "Grade 2 only",
+      "ndcg_gain": "1 for grade 2; 0 for grades 0 and 1",
+      "recall_denominator": "All grade-2 papers in the judged pool for that query."
+    }
+  },
+  "pooling_limitation": "Both definitions use the same pooled set: top five from each of four retrieval systems, deduplicated within query. The strict threshold does not correct incomplete pooling or the fact that the pool is composed of candidates retrieved by the evaluated systems.",
+  "annotation_provenance": "AI-assisted relevance labels as recorded in the supplied CSV. The CSV does not contain a separate human-review grade field, so this analysis does not independently establish human review status.",
+  "original_metrics_cross_check": "Passed: recomputed grade-1-or-2 metrics match the original final_metrics_by_query.csv to numerical precision.",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261227,
+    "method": "Paired query-level percentile bootstrap",
+    "confidence_interval": "95%",
+    "interpretation": "An interval excluding zero indicates evidence of a difference under this bootstrap analysis. An interval containing or touching zero is inconclusive, not proof of equivalence."
+  },
+  "summary": [
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system": "BM25",
+      "queries": 40,
+      "mean_recall_at_5": 0.3540293713639302,
+      "mean_mrr_at_5": 0.9333333333333333,
+      "mean_ndcg_at_5": 0.7994989453705502
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system": "Dense HNSW",
+      "queries": 40,
+      "mean_recall_at_5": 0.3853887758483347,
+      "mean_mrr_at_5": 0.9875,
+      "mean_ndcg_at_5": 0.9069857160189994
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system": "Hybrid RRF",
+      "queries": 40,
+      "mean_recall_at_5": 0.37806554352510235,
+      "mean_mrr_at_5": 1.0,
+      "mean_ndcg_at_5": 0.9100981556128727
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system": "Hybrid RRF + Reranker",
+      "queries": 40,
+      "mean_recall_at_5": 0.3809151938747527,
+      "mean_mrr_at_5": 1.0,
+      "mean_ndcg_at_5": 0.9073821313359735
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system": "BM25",
+      "queries": 40,
+      "mean_recall_at_5": 0.33785603285603283,
+      "mean_mrr_at_5": 0.8583333333333333,
+      "mean_ndcg_at_5": 0.7451648579157585
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system": "Dense HNSW",
+      "queries": 40,
+      "mean_recall_at_5": 0.3890464743589744,
+      "mean_mrr_at_5": 0.9166666666666666,
+      "mean_ndcg_at_5": 0.8664938309490796
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system": "Hybrid RRF",
+      "queries": 40,
+      "mean_recall_at_5": 0.39735986235986237,
+      "mean_mrr_at_5": 0.9229166666666667,
+      "mean_ndcg_at_5": 0.8766743021277357
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system": "Hybrid RRF + Reranker",
+      "queries": 40,
+      "mean_recall_at_5": 0.3748284007659008,
+      "mean_mrr_at_5": 0.9375,
+      "mean_ndcg_at_5": 0.8675961393030538
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.03135940448440449,
+      "ci_95_low": -0.05691269841269842,
+      "ci_95_high": -0.011973496121933621,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.05416666666666667,
+      "ci_95_low": -0.12083333333333333,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.10748677064844908,
+      "ci_95_low": -0.17174397005970513,
+      "ci_95_high": -0.04902650503114971,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.024036172161172164,
+      "ci_95_low": -0.0444008638930514,
+      "ci_95_high": -0.005101682171994676,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.06666666666666667,
+      "ci_95_low": -0.12916666666666668,
+      "ci_95_high": -0.01666666666666667,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.11059921024232239,
+      "ci_95_low": -0.1618271833513043,
+      "ci_95_high": -0.05976952284511068,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.026885822510822513,
+      "ci_95_low": -0.049135856331168834,
+      "ci_95_high": -0.01046502976190477,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.06666666666666667,
+      "ci_95_low": -0.12916666666666668,
+      "ci_95_high": -0.01666666666666667,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.10788318596542316,
+      "ci_95_low": -0.16174629379963915,
+      "ci_95_high": -0.05723724521594889,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": 0.007323232323232324,
+      "ci_95_low": 0.0,
+      "ci_95_high": 0.01641414141414142,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.0125,
+      "ci_95_low": -0.0375,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.0031124395938733006,
+      "ci_95_low": -0.03833634231669232,
+      "ci_95_high": 0.028962753987682333,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": 0.0044735819735819745,
+      "ci_95_low": -0.006994949494949491,
+      "ci_95_high": 0.016064491064491062,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.0125,
+      "ci_95_low": -0.0375,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.0003964153169740761,
+      "ci_95_low": -0.04308591498985715,
+      "ci_95_high": 0.038500653801131234,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.00284965034965035,
+      "ci_95_low": -0.016136363636363636,
+      "ci_95_high": 0.008041958041958041,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": 0.0,
+      "ci_95_low": 0.0,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "pooled_grade_1_or_2",
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": 0.0027160242768992245,
+      "ci_95_low": -0.031863215526235986,
+      "ci_95_high": 0.03546710743253959,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.051190441502941504,
+      "ci_95_low": -0.09860265515734266,
+      "ci_95_high": -0.006016971743534283,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.058333333333333334,
+      "ci_95_low": -0.15,
+      "ci_95_high": 0.037500000000000006,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.12132897303332109,
+      "ci_95_low": -0.20063783198550666,
+      "ci_95_high": -0.04428684875333453,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.05950382950382951,
+      "ci_95_low": -0.09170460529054279,
+      "ci_95_high": -0.028596962932900434,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.06458333333333334,
+      "ci_95_low": -0.13958333333333334,
+      "ci_95_high": 0.00625,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.13150944421197716,
+      "ci_95_low": -0.19849437724859423,
+      "ci_95_high": -0.06896722552484,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.036972367909867916,
+      "ci_95_low": -0.08271308812715064,
+      "ci_95_high": 0.014943004911754827,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.07916666666666666,
+      "ci_95_low": -0.1625,
+      "ci_95_high": 0.008333333333333331,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.1224312813872953,
+      "ci_95_low": -0.19434729570646816,
+      "ci_95_high": -0.05595882510755139,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.008313388000888,
+      "ci_95_low": -0.037322431908369404,
+      "ci_95_high": 0.019463093330280824,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.00625,
+      "ci_95_low": -0.07500000000000001,
+      "ci_95_high": 0.06666666666666668,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.010180471178656076,
+      "ci_95_low": -0.06003709039246566,
+      "ci_95_high": 0.037454814574933736,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": 0.014218073593073591,
+      "ci_95_low": -0.01766328983516484,
+      "ci_95_high": 0.04913071824009322,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.020833333333333336,
+      "ci_95_low": -0.10833333333333334,
+      "ci_95_high": 0.07083333333333333,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.0011023083539742143,
+      "ci_95_low": -0.05458339879393125,
+      "ci_95_high": 0.05344444083320879,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": 0.02253146159396159,
+      "ci_95_low": -0.014036088911088911,
+      "ci_95_high": 0.06563830440392937,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.014583333333333334,
+      "ci_95_low": -0.07291666666666667,
+      "ci_95_high": 0.0375,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "relevance_definition": "strict_grade_2_only",
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": 0.009078162824681862,
+      "ci_95_low": -0.03895059511391093,
+      "ci_95_high": 0.05404641385988943,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    }
+  ]
+}

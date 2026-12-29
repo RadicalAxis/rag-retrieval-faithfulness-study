@@ -1,0 +1,10 @@
+# Direct Python dependencies used by the final retrieval and generation scripts.
+# PostgreSQL 17 with the pgvector extension is a separate service requirement.
+bm25s
+numpy
+pgvector
+psycopg[binary]
+python-dotenv
+sentence-transformers
+torch
+google-genai

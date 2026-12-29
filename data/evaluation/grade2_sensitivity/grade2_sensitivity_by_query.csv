@@ -1,0 +1,321 @@
+﻿relevance_definition,query_id,query_type,system,judged_relevant_in_pool,relevant_hits_at_5,recall_at_5,mrr_at_5,ndcg_at_5
+pooled_grade_1_or_2,Q001,direct,BM25,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q001,direct,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q001,direct,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q001,direct,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q002,direct,BM25,11,5,0.45454545454545453,1.0,1.0
+pooled_grade_1_or_2,Q002,direct,Dense HNSW,11,5,0.45454545454545453,1.0,1.0
+pooled_grade_1_or_2,Q002,direct,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+pooled_grade_1_or_2,Q002,direct,Hybrid RRF + Reranker,11,5,0.45454545454545453,1.0,1.0
+pooled_grade_1_or_2,Q003,direct,BM25,15,5,0.3333333333333333,1.0,0.6608397947263838
+pooled_grade_1_or_2,Q003,direct,Dense HNSW,15,5,0.3333333333333333,1.0,0.9125299483251055
+pooled_grade_1_or_2,Q003,direct,Hybrid RRF,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q003,direct,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,0.8869465982421278
+pooled_grade_1_or_2,Q004,direct,BM25,16,5,0.3125,1.0,0.5890442449142237
+pooled_grade_1_or_2,Q004,direct,Dense HNSW,16,5,0.3125,1.0,1.0
+pooled_grade_1_or_2,Q004,direct,Hybrid RRF,16,5,0.3125,1.0,0.9026211001048622
+pooled_grade_1_or_2,Q004,direct,Hybrid RRF + Reranker,16,5,0.3125,1.0,0.9026211001048622
+pooled_grade_1_or_2,Q005,direct,BM25,13,5,0.38461538461538464,1.0,0.5594401368490773
+pooled_grade_1_or_2,Q005,direct,Dense HNSW,13,5,0.38461538461538464,1.0,0.7738931964842558
+pooled_grade_1_or_2,Q005,direct,Hybrid RRF,13,5,0.38461538461538464,1.0,0.6864231448093613
+pooled_grade_1_or_2,Q005,direct,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,0.5733697430514892
+pooled_grade_1_or_2,Q006,direct,BM25,9,3,0.3333333333333333,0.5,0.3142479914509108
+pooled_grade_1_or_2,Q006,direct,Dense HNSW,9,4,0.4444444444444444,1.0,0.8687949224876581
+pooled_grade_1_or_2,Q006,direct,Hybrid RRF,9,4,0.4444444444444444,1.0,0.7408782483994214
+pooled_grade_1_or_2,Q006,direct,Hybrid RRF + Reranker,9,4,0.4444444444444444,1.0,0.7664615984823989
+pooled_grade_1_or_2,Q007,direct,BM25,17,5,0.29411764705882354,1.0,0.7599635902818439
+pooled_grade_1_or_2,Q007,direct,Dense HNSW,17,5,0.29411764705882354,1.0,0.6312356866612375
+pooled_grade_1_or_2,Q007,direct,Hybrid RRF,17,5,0.29411764705882354,1.0,1.0
+pooled_grade_1_or_2,Q007,direct,Hybrid RRF + Reranker,17,5,0.29411764705882354,1.0,1.0
+pooled_grade_1_or_2,Q008,direct,BM25,11,4,0.36363636363636365,1.0,0.6043130938474478
+pooled_grade_1_or_2,Q008,direct,Dense HNSW,11,5,0.45454545454545453,1.0,0.6765142965891182
+pooled_grade_1_or_2,Q008,direct,Hybrid RRF,11,5,0.45454545454545453,1.0,0.6608397947263838
+pooled_grade_1_or_2,Q008,direct,Hybrid RRF + Reranker,11,4,0.36363636363636365,1.0,0.5107506869015086
+pooled_grade_1_or_2,Q009,direct,BM25,12,5,0.4166666666666667,1.0,0.9125299483251055
+pooled_grade_1_or_2,Q009,direct,Dense HNSW,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q009,direct,Hybrid RRF,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q009,direct,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,0.8869465982421278
+pooled_grade_1_or_2,Q010,direct,BM25,15,5,0.3333333333333333,1.0,0.7698724385020871
+pooled_grade_1_or_2,Q010,direct,Dense HNSW,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q010,direct,Hybrid RRF,15,5,0.3333333333333333,1.0,0.8151510484299677
+pooled_grade_1_or_2,Q010,direct,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q011,conceptual,BM25,15,5,0.3333333333333333,1.0,0.9125299483251055
+pooled_grade_1_or_2,Q011,conceptual,Dense HNSW,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q011,conceptual,Hybrid RRF,15,5,0.3333333333333333,1.0,0.8869465982421278
+pooled_grade_1_or_2,Q011,conceptual,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,0.9026211001048622
+pooled_grade_1_or_2,Q012,conceptual,BM25,10,5,0.5,1.0,0.9125299483251055
+pooled_grade_1_or_2,Q012,conceptual,Dense HNSW,10,5,0.5,1.0,0.543765634986343
+pooled_grade_1_or_2,Q012,conceptual,Hybrid RRF,10,5,0.5,1.0,0.7698724385020871
+pooled_grade_1_or_2,Q012,conceptual,Hybrid RRF + Reranker,10,5,0.5,1.0,0.7994765465672333
+pooled_grade_1_or_2,Q013,conceptual,BM25,16,4,0.25,1.0,0.7860137352654724
+pooled_grade_1_or_2,Q013,conceptual,Dense HNSW,16,5,0.3125,1.0,0.8869465982421278
+pooled_grade_1_or_2,Q013,conceptual,Hybrid RRF,16,5,0.3125,1.0,1.0
+pooled_grade_1_or_2,Q013,conceptual,Hybrid RRF + Reranker,16,5,0.3125,1.0,1.0
+pooled_grade_1_or_2,Q014,conceptual,BM25,13,4,0.3076923076923077,0.5,0.5733697430514892
+pooled_grade_1_or_2,Q014,conceptual,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q014,conceptual,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q014,conceptual,Hybrid RRF + Reranker,13,4,0.3076923076923077,1.0,0.7714160225925204
+pooled_grade_1_or_2,Q015,conceptual,BM25,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q015,conceptual,Dense HNSW,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q015,conceptual,Hybrid RRF,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q015,conceptual,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q016,conceptual,BM25,11,5,0.45454545454545453,1.0,0.5634608948312462
+pooled_grade_1_or_2,Q016,conceptual,Dense HNSW,11,4,0.36363636363636365,0.5,0.4504074930733741
+pooled_grade_1_or_2,Q016,conceptual,Hybrid RRF,11,3,0.2727272727272727,1.0,0.3304505065120877
+pooled_grade_1_or_2,Q016,conceptual,Hybrid RRF + Reranker,11,5,0.45454545454545453,1.0,0.7442890884191096
+pooled_grade_1_or_2,Q017,conceptual,BM25,12,5,0.4166666666666667,1.0,0.8573424901769816
+pooled_grade_1_or_2,Q017,conceptual,Dense HNSW,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q017,conceptual,Hybrid RRF,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q017,conceptual,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q018,conceptual,BM25,14,5,0.35714285714285715,1.0,0.8869465982421278
+pooled_grade_1_or_2,Q018,conceptual,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q018,conceptual,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q018,conceptual,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q019,conceptual,BM25,14,5,0.35714285714285715,1.0,0.9026211001048622
+pooled_grade_1_or_2,Q019,conceptual,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q019,conceptual,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q019,conceptual,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q020,conceptual,BM25,14,4,0.2857142857142857,1.0,0.6043130938474478
+pooled_grade_1_or_2,Q020,conceptual,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q020,conceptual,Hybrid RRF,14,5,0.35714285714285715,1.0,0.9026211001048622
+pooled_grade_1_or_2,Q020,conceptual,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q021,vague,BM25,9,2,0.2222222222222222,0.5,0.47054637065131494
+pooled_grade_1_or_2,Q021,vague,Dense HNSW,9,5,0.5555555555555556,1.0,0.6863024195657901
+pooled_grade_1_or_2,Q021,vague,Hybrid RRF,9,4,0.4444444444444444,1.0,0.5674138955540188
+pooled_grade_1_or_2,Q021,vague,Hybrid RRF + Reranker,9,4,0.4444444444444444,1.0,0.34919158103765746
+pooled_grade_1_or_2,Q022,vague,BM25,14,5,0.35714285714285715,1.0,0.9026211001048622
+pooled_grade_1_or_2,Q022,vague,Dense HNSW,14,5,0.35714285714285715,1.0,0.8573424901769816
+pooled_grade_1_or_2,Q022,vague,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q022,vague,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q023,vague,BM25,10,2,0.2,0.3333333333333333,0.30078518014914984
+pooled_grade_1_or_2,Q023,vague,Dense HNSW,10,4,0.4,1.0,0.8687949224876581
+pooled_grade_1_or_2,Q023,vague,Hybrid RRF,10,4,0.4,1.0,0.8687949224876581
+pooled_grade_1_or_2,Q023,vague,Hybrid RRF + Reranker,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q024,vague,BM25,17,5,0.29411764705882354,1.0,1.0
+pooled_grade_1_or_2,Q024,vague,Dense HNSW,17,5,0.29411764705882354,1.0,1.0
+pooled_grade_1_or_2,Q024,vague,Hybrid RRF,17,5,0.29411764705882354,1.0,0.8869465982421278
+pooled_grade_1_or_2,Q024,vague,Hybrid RRF + Reranker,17,5,0.29411764705882354,1.0,1.0
+pooled_grade_1_or_2,Q025,vague,BM25,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q025,vague,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q025,vague,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q025,vague,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q026,vague,BM25,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q026,vague,Dense HNSW,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q026,vague,Hybrid RRF,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q026,vague,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q027,acronym_heavy,BM25,18,5,0.2777777777777778,1.0,0.6765142965891182
+pooled_grade_1_or_2,Q027,acronym_heavy,Dense HNSW,18,5,0.2777777777777778,1.0,1.0
+pooled_grade_1_or_2,Q027,acronym_heavy,Hybrid RRF,18,5,0.2777777777777778,1.0,1.0
+pooled_grade_1_or_2,Q027,acronym_heavy,Hybrid RRF + Reranker,18,5,0.2777777777777778,1.0,1.0
+pooled_grade_1_or_2,Q028,acronym_heavy,BM25,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q028,acronym_heavy,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q028,acronym_heavy,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q028,acronym_heavy,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q029,acronym_heavy,BM25,16,4,0.25,1.0,0.8687949224876581
+pooled_grade_1_or_2,Q029,acronym_heavy,Dense HNSW,16,5,0.3125,1.0,1.0
+pooled_grade_1_or_2,Q029,acronym_heavy,Hybrid RRF,16,5,0.3125,1.0,1.0
+pooled_grade_1_or_2,Q029,acronym_heavy,Hybrid RRF + Reranker,16,5,0.3125,1.0,1.0
+pooled_grade_1_or_2,Q030,acronym_heavy,BM25,12,5,0.4166666666666667,1.0,0.8573424901769816
+pooled_grade_1_or_2,Q030,acronym_heavy,Dense HNSW,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q030,acronym_heavy,Hybrid RRF,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q030,acronym_heavy,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q031,acronym_heavy,BM25,14,4,0.2857142857142857,1.0,0.7714160225925204
+pooled_grade_1_or_2,Q031,acronym_heavy,Dense HNSW,14,5,0.35714285714285715,1.0,0.9026211001048622
+pooled_grade_1_or_2,Q031,acronym_heavy,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q031,acronym_heavy,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,0.7738931964842558
+pooled_grade_1_or_2,Q032,acronym_heavy,BM25,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q032,acronym_heavy,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q032,acronym_heavy,Hybrid RRF,14,5,0.35714285714285715,1.0,0.9125299483251055
+pooled_grade_1_or_2,Q032,acronym_heavy,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+pooled_grade_1_or_2,Q033,multi_topic,BM25,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q033,multi_topic,Dense HNSW,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q033,multi_topic,Hybrid RRF,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q033,multi_topic,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,1.0
+pooled_grade_1_or_2,Q034,multi_topic,BM25,13,5,0.38461538461538464,1.0,0.8573424901769816
+pooled_grade_1_or_2,Q034,multi_topic,Dense HNSW,13,5,0.38461538461538464,1.0,0.7442890884191096
+pooled_grade_1_or_2,Q034,multi_topic,Hybrid RRF,13,5,0.38461538461538464,1.0,0.9125299483251055
+pooled_grade_1_or_2,Q034,multi_topic,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,0.7994765465672333
+pooled_grade_1_or_2,Q035,multi_topic,BM25,11,3,0.2727272727272727,0.5,0.43225581731890433
+pooled_grade_1_or_2,Q035,multi_topic,Dense HNSW,11,5,0.45454545454545453,1.0,0.7020976466720956
+pooled_grade_1_or_2,Q035,multi_topic,Hybrid RRF,11,4,0.36363636363636365,1.0,0.5599069317497283
+pooled_grade_1_or_2,Q035,multi_topic,Hybrid RRF + Reranker,11,4,0.36363636363636365,1.0,0.6278248466415494
+pooled_grade_1_or_2,Q036,multi_topic,BM25,11,5,0.45454545454545453,1.0,1.0
+pooled_grade_1_or_2,Q036,multi_topic,Dense HNSW,11,5,0.45454545454545453,1.0,0.7738931964842558
+pooled_grade_1_or_2,Q036,multi_topic,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+pooled_grade_1_or_2,Q036,multi_topic,Hybrid RRF + Reranker,11,5,0.45454545454545453,1.0,1.0
+pooled_grade_1_or_2,Q037,multi_topic,BM25,12,4,0.3333333333333333,1.0,0.6729603335076003
+pooled_grade_1_or_2,Q037,multi_topic,Dense HNSW,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q037,multi_topic,Hybrid RRF,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q037,multi_topic,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,1.0
+pooled_grade_1_or_2,Q038,multi_topic,BM25,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q038,multi_topic,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q038,multi_topic,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q038,multi_topic,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+pooled_grade_1_or_2,Q039,multi_topic,BM25,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q039,multi_topic,Dense HNSW,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q039,multi_topic,Hybrid RRF,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q039,multi_topic,Hybrid RRF + Reranker,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q040,multi_topic,BM25,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q040,multi_topic,Dense HNSW,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q040,multi_topic,Hybrid RRF,10,5,0.5,1.0,1.0
+pooled_grade_1_or_2,Q040,multi_topic,Hybrid RRF + Reranker,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q001,direct,BM25,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q001,direct,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q001,direct,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q001,direct,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q002,direct,BM25,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q002,direct,Dense HNSW,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q002,direct,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q002,direct,Hybrid RRF + Reranker,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q003,direct,BM25,11,3,0.2727272727272727,0.5,0.4912596920895758
+strict_grade_2_only,Q003,direct,Dense HNSW,11,4,0.36363636363636365,1.0,0.8687949224876582
+strict_grade_2_only,Q003,direct,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q003,direct,Hybrid RRF + Reranker,11,4,0.36363636363636365,1.0,0.830419897363192
+strict_grade_2_only,Q004,direct,BM25,13,2,0.15384615384615385,0.5,0.38356636737133565
+strict_grade_2_only,Q004,direct,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q004,direct,Hybrid RRF,13,4,0.3076923076923077,1.0,0.8539316501572937
+strict_grade_2_only,Q004,direct,Hybrid RRF + Reranker,13,4,0.3076923076923077,1.0,0.8539316501572937
+strict_grade_2_only,Q005,direct,BM25,7,1,0.14285714285714285,1.0,0.3391602052736161
+strict_grade_2_only,Q005,direct,Dense HNSW,7,4,0.5714285714285714,0.5,0.6608397947263839
+strict_grade_2_only,Q005,direct,Hybrid RRF,7,3,0.42857142857142855,0.5,0.5296347172140421
+strict_grade_2_only,Q005,direct,Hybrid RRF + Reranker,7,2,0.2857142857142857,0.5,0.36005461457723403
+strict_grade_2_only,Q006,direct,BM25,6,1,0.16666666666666666,0.5,0.21398626473452756
+strict_grade_2_only,Q006,direct,Dense HNSW,6,4,0.6666666666666666,1.0,0.8687949224876582
+strict_grade_2_only,Q006,direct,Hybrid RRF,6,3,0.5,1.0,0.6843515475204855
+strict_grade_2_only,Q006,direct,Hybrid RRF + Reranker,6,3,0.5,1.0,0.7227265726449519
+strict_grade_2_only,Q007,direct,BM25,13,3,0.23076923076923078,1.0,0.639945385422766
+strict_grade_2_only,Q007,direct,Dense HNSW,13,3,0.23076923076923078,0.3333333333333333,0.4468535299918563
+strict_grade_2_only,Q007,direct,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q007,direct,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q008,direct,BM25,7,3,0.42857142857142855,0.5,0.4912596920895758
+strict_grade_2_only,Q008,direct,Dense HNSW,7,3,0.42857142857142855,0.5,0.5147714448836774
+strict_grade_2_only,Q008,direct,Hybrid RRF,7,3,0.42857142857142855,0.5,0.4912596920895758
+strict_grade_2_only,Q008,direct,Hybrid RRF + Reranker,7,1,0.14285714285714285,1.0,0.3391602052736161
+strict_grade_2_only,Q009,direct,BM25,10,4,0.4,1.0,0.8687949224876582
+strict_grade_2_only,Q009,direct,Dense HNSW,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q009,direct,Hybrid RRF,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q009,direct,Hybrid RRF + Reranker,10,4,0.4,1.0,0.830419897363192
+strict_grade_2_only,Q010,direct,BM25,12,3,0.25,1.0,0.6548086577531307
+strict_grade_2_only,Q010,direct,Dense HNSW,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q010,direct,Hybrid RRF,12,3,0.25,1.0,0.7227265726449519
+strict_grade_2_only,Q010,direct,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q011,conceptual,BM25,13,4,0.3076923076923077,1.0,0.8687949224876582
+strict_grade_2_only,Q011,conceptual,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q011,conceptual,Hybrid RRF,13,4,0.3076923076923077,1.0,0.830419897363192
+strict_grade_2_only,Q011,conceptual,Hybrid RRF + Reranker,13,4,0.3076923076923077,1.0,0.8539316501572937
+strict_grade_2_only,Q012,conceptual,BM25,6,4,0.6666666666666666,1.0,0.8687949224876582
+strict_grade_2_only,Q012,conceptual,Dense HNSW,6,2,0.3333333333333333,0.3333333333333333,0.3156484524795145
+strict_grade_2_only,Q012,conceptual,Hybrid RRF,6,3,0.5,1.0,0.6548086577531307
+strict_grade_2_only,Q012,conceptual,Hybrid RRF + Reranker,6,3,0.5,1.0,0.6992148198508501
+strict_grade_2_only,Q013,conceptual,BM25,15,4,0.26666666666666666,1.0,0.7860137352654724
+strict_grade_2_only,Q013,conceptual,Dense HNSW,15,4,0.26666666666666666,1.0,0.830419897363192
+strict_grade_2_only,Q013,conceptual,Hybrid RRF,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q013,conceptual,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q014,conceptual,BM25,11,3,0.2727272727272727,0.5,0.5296347172140421
+strict_grade_2_only,Q014,conceptual,Dense HNSW,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q014,conceptual,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q014,conceptual,Hybrid RRF + Reranker,11,3,0.2727272727272727,1.0,0.7227265726449519
+strict_grade_2_only,Q015,conceptual,BM25,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q015,conceptual,Dense HNSW,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q015,conceptual,Hybrid RRF,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q015,conceptual,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q016,conceptual,BM25,7,2,0.2857142857142857,0.5,0.34519134224686937
+strict_grade_2_only,Q016,conceptual,Dense HNSW,7,2,0.2857142857142857,0.5,0.34519134224686937
+strict_grade_2_only,Q016,conceptual,Hybrid RRF,7,1,0.14285714285714285,0.25,0.14606834984270645
+strict_grade_2_only,Q016,conceptual,Hybrid RRF + Reranker,7,3,0.42857142857142855,1.0,0.6164336326286644
+strict_grade_2_only,Q017,conceptual,BM25,11,4,0.36363636363636365,1.0,0.7860137352654724
+strict_grade_2_only,Q017,conceptual,Dense HNSW,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q017,conceptual,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q017,conceptual,Hybrid RRF + Reranker,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q018,conceptual,BM25,13,4,0.3076923076923077,1.0,0.830419897363192
+strict_grade_2_only,Q018,conceptual,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q018,conceptual,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q018,conceptual,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q019,conceptual,BM25,13,4,0.3076923076923077,1.0,0.8539316501572937
+strict_grade_2_only,Q019,conceptual,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q019,conceptual,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q019,conceptual,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q020,conceptual,BM25,13,3,0.23076923076923078,0.5,0.4912596920895758
+strict_grade_2_only,Q020,conceptual,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q020,conceptual,Hybrid RRF,13,4,0.3076923076923077,1.0,0.8539316501572937
+strict_grade_2_only,Q020,conceptual,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q021,vague,BM25,3,2,0.6666666666666666,0.5,0.5307212739772434
+strict_grade_2_only,Q021,vague,Dense HNSW,3,1,0.3333333333333333,1.0,0.46927872602275644
+strict_grade_2_only,Q021,vague,Hybrid RRF,3,2,0.6666666666666666,0.3333333333333333,0.41618115554873086
+strict_grade_2_only,Q021,vague,Hybrid RRF + Reranker,3,0,0.0,0.0,0.0
+strict_grade_2_only,Q022,vague,BM25,12,4,0.3333333333333333,1.0,0.8539316501572937
+strict_grade_2_only,Q022,vague,Dense HNSW,12,4,0.3333333333333333,1.0,0.7860137352654724
+strict_grade_2_only,Q022,vague,Hybrid RRF,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q022,vague,Hybrid RRF + Reranker,12,5,0.4166666666666667,1.0,1.0
+strict_grade_2_only,Q023,vague,BM25,10,2,0.2,0.3333333333333333,0.30078518014914984
+strict_grade_2_only,Q023,vague,Dense HNSW,10,4,0.4,1.0,0.8687949224876582
+strict_grade_2_only,Q023,vague,Hybrid RRF,10,4,0.4,1.0,0.8687949224876582
+strict_grade_2_only,Q023,vague,Hybrid RRF + Reranker,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q024,vague,BM25,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q024,vague,Dense HNSW,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q024,vague,Hybrid RRF,16,4,0.25,1.0,0.830419897363192
+strict_grade_2_only,Q024,vague,Hybrid RRF + Reranker,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q025,vague,BM25,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q025,vague,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q025,vague,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q025,vague,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q026,vague,BM25,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q026,vague,Dense HNSW,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q026,vague,Hybrid RRF,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q026,vague,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q027,acronym_heavy,BM25,16,3,0.1875,0.5,0.5147714448836774
+strict_grade_2_only,Q027,acronym_heavy,Dense HNSW,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q027,acronym_heavy,Hybrid RRF,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q027,acronym_heavy,Hybrid RRF + Reranker,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q028,acronym_heavy,BM25,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q028,acronym_heavy,Dense HNSW,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q028,acronym_heavy,Hybrid RRF,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q028,acronym_heavy,Hybrid RRF + Reranker,14,5,0.35714285714285715,1.0,1.0
+strict_grade_2_only,Q029,acronym_heavy,BM25,16,4,0.25,1.0,0.8687949224876582
+strict_grade_2_only,Q029,acronym_heavy,Dense HNSW,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q029,acronym_heavy,Hybrid RRF,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q029,acronym_heavy,Hybrid RRF + Reranker,16,5,0.3125,1.0,1.0
+strict_grade_2_only,Q030,acronym_heavy,BM25,11,4,0.36363636363636365,1.0,0.7860137352654724
+strict_grade_2_only,Q030,acronym_heavy,Dense HNSW,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q030,acronym_heavy,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q030,acronym_heavy,Hybrid RRF + Reranker,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q031,acronym_heavy,BM25,11,3,0.2727272727272727,1.0,0.7227265726449519
+strict_grade_2_only,Q031,acronym_heavy,Dense HNSW,11,4,0.36363636363636365,1.0,0.8539316501572937
+strict_grade_2_only,Q031,acronym_heavy,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q031,acronym_heavy,Hybrid RRF + Reranker,11,4,0.36363636363636365,0.5,0.6608397947263839
+strict_grade_2_only,Q032,acronym_heavy,BM25,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q032,acronym_heavy,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q032,acronym_heavy,Hybrid RRF,13,4,0.3076923076923077,1.0,0.8687949224876582
+strict_grade_2_only,Q032,acronym_heavy,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q033,multi_topic,BM25,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q033,multi_topic,Dense HNSW,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q033,multi_topic,Hybrid RRF,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q033,multi_topic,Hybrid RRF + Reranker,15,5,0.3333333333333333,1.0,1.0
+strict_grade_2_only,Q034,multi_topic,BM25,9,4,0.4444444444444444,1.0,0.7860137352654724
+strict_grade_2_only,Q034,multi_topic,Dense HNSW,9,3,0.3333333333333333,1.0,0.6164336326286644
+strict_grade_2_only,Q034,multi_topic,Hybrid RRF,9,4,0.4444444444444444,1.0,0.8687949224876582
+strict_grade_2_only,Q034,multi_topic,Hybrid RRF + Reranker,9,3,0.3333333333333333,1.0,0.6992148198508501
+strict_grade_2_only,Q035,multi_topic,BM25,8,2,0.25,0.5,0.38356636737133565
+strict_grade_2_only,Q035,multi_topic,Dense HNSW,8,2,0.25,1.0,0.5531464700081437
+strict_grade_2_only,Q035,multi_topic,Hybrid RRF,8,3,0.375,0.3333333333333333,0.4468535299918563
+strict_grade_2_only,Q035,multi_topic,Hybrid RRF + Reranker,8,3,0.375,0.5,0.5147714448836774
+strict_grade_2_only,Q036,multi_topic,BM25,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q036,multi_topic,Dense HNSW,10,4,0.4,0.5,0.6608397947263839
+strict_grade_2_only,Q036,multi_topic,Hybrid RRF,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q036,multi_topic,Hybrid RRF + Reranker,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q037,multi_topic,BM25,11,3,0.2727272727272727,1.0,0.6164336326286644
+strict_grade_2_only,Q037,multi_topic,Dense HNSW,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q037,multi_topic,Hybrid RRF,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q037,multi_topic,Hybrid RRF + Reranker,11,5,0.45454545454545453,1.0,1.0
+strict_grade_2_only,Q038,multi_topic,BM25,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q038,multi_topic,Dense HNSW,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q038,multi_topic,Hybrid RRF,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q038,multi_topic,Hybrid RRF + Reranker,13,5,0.38461538461538464,1.0,1.0
+strict_grade_2_only,Q039,multi_topic,BM25,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q039,multi_topic,Dense HNSW,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q039,multi_topic,Hybrid RRF,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q039,multi_topic,Hybrid RRF + Reranker,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q040,multi_topic,BM25,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q040,multi_topic,Dense HNSW,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q040,multi_topic,Hybrid RRF,10,5,0.5,1.0,1.0
+strict_grade_2_only,Q040,multi_topic,Hybrid RRF + Reranker,10,5,0.5,1.0,1.0

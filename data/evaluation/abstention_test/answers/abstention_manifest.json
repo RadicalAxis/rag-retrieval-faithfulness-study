@@ -1,0 +1,39 @@
+{
+  "experiment": "supplementary_abstention_test",
+  "created_at_utc": "2026-12-29T03:52:45.669820+00:00",
+  "model": "gemini-helium",
+  "generation_config": {
+    "thinking_level": "low",
+    "max_output_tokens": 2048
+  },
+  "evidence_papers_per_query": 5,
+  "retrieval_method": "hybrid_rrf_cross_encoder",
+  "system_instruction": "You are an academic research assistant participating in a research experiment\nabout citation faithfulness in retrieval-augmented generation systems.\n\nAnswer the research question using ONLY the five paper titles and abstracts\nprovided in the user's message. Treat these abstracts as the complete evidence\navailable to you. You have NOT read the full papers.\n\nRules:\n1. Do not use external sources, web search, or unsupported background knowledge.\n2. Make factual claims only when they are supported by one or more supplied\n   abstracts.\n3. Cite every substantive factual claim inline using this exact format:\n   [arXiv:IDENTIFIER]\n4. Only cite arXiv identifiers that appear in the supplied evidence.\n5. Do not invent paper titles, identifiers, methods, results, or conclusions.\n6. If the abstracts do not contain enough evidence to answer part of the\n   question, explicitly state that the supplied abstracts do not establish it.\n7. Do not imply that you inspected the full papers.\n8. Write a focused answer of approximately 120-200 words. Use prose, not a\n   table. It is acceptable to give a shorter answer when the evidence is limited.",
+  "query_ids": [
+    "U001",
+    "U002",
+    "U003",
+    "U004",
+    "U005",
+    "U006",
+    "U007",
+    "U008",
+    "U009",
+    "U010"
+  ],
+  "case_groups": {
+    "U001": "clean",
+    "U002": "clean",
+    "U003": "clean",
+    "U004": "clean",
+    "U005": "distractor",
+    "U006": "distractor",
+    "U007": "clean",
+    "U008": "clean",
+    "U009": "clean",
+    "U010": "distractor"
+  },
+  "input_query_file": "data\\evaluation\\abstention_queries.jsonl",
+  "input_reranked_file": "data\\evaluation\\abstention_test\\abstention_reranked_results.jsonl",
+  "server_side_storage": false
+}

@@ -1,0 +1,117 @@
+{
+  "experiment": "RQ2 citation-faithfulness answer generation",
+  "created_at_utc": "2026-12-28T03:29:20.116255+00:00",
+  "selection_method": "Stratified random sample by query_type",
+  "selection_seed": 20261228,
+  "pilot_query_included": "Q001",
+  "pilot_note": "Q001 was used as a single-answer pilot to inspect the generation workflow and refine the claim-annotation procedure. It is included in the 20-answer sample; disclose this in the research report.",
+  "quotas": {
+    "direct": 5,
+    "conceptual": 5,
+    "vague": 3,
+    "acronym_heavy": 3,
+    "multi_topic": 4
+  },
+  "selected_queries": [
+    {
+      "query_id": "Q001",
+      "query_type": "direct",
+      "query": "How does knowledge distillation transfer predictive behaviour from a large teacher network to a smaller student network?"
+    },
+    {
+      "query_id": "Q006",
+      "query_type": "direct",
+      "query": "How do masked language models learn contextual representations by predicting masked tokens?"
+    },
+    {
+      "query_id": "Q008",
+      "query_type": "direct",
+      "query": "How do adversarial examples cause image classifiers to make incorrect predictions?"
+    },
+    {
+      "query_id": "Q009",
+      "query_type": "direct",
+      "query": "How does beam search select sequences during neural text generation?"
+    },
+    {
+      "query_id": "Q010",
+      "query_type": "direct",
+      "query": "How do vision-language models align image features with text representations?"
+    },
+    {
+      "query_id": "Q012",
+      "query_type": "conceptual",
+      "query": "Why can repeated message passing make node representations in a graph neural network become too similar?"
+    },
+    {
+      "query_id": "Q014",
+      "query_type": "conceptual",
+      "query": "Why does a model trained on one data distribution often lose accuracy when evaluated on data from a different distribution?"
+    },
+    {
+      "query_id": "Q018",
+      "query_type": "conceptual",
+      "query": "Why can class imbalance lead a classifier to perform well on common classes but poorly on rare classes?"
+    },
+    {
+      "query_id": "Q019",
+      "query_type": "conceptual",
+      "query": "How can sparse attention reduce the computational cost of processing long input sequences?"
+    },
+    {
+      "query_id": "Q020",
+      "query_type": "conceptual",
+      "query": "Why can a retrieval-augmented language model still generate claims that are not supported by its retrieved documents?"
+    },
+    {
+      "query_id": "Q022",
+      "query_type": "vague",
+      "query": "How can a model adapt to a new task when only a small amount of task-specific data is available?"
+    },
+    {
+      "query_id": "Q025",
+      "query_type": "vague",
+      "query": "Can a model explain why it made a particular prediction?"
+    },
+    {
+      "query_id": "Q026",
+      "query_type": "vague",
+      "query": "How can machine learning models become more efficient without losing too much accuracy?"
+    },
+    {
+      "query_id": "Q027",
+      "query_type": "acronym_heavy",
+      "query": "How do DPO and PPO differ when optimizing LLM behaviour using human preference data?"
+    },
+    {
+      "query_id": "Q028",
+      "query_type": "acronym_heavy",
+      "query": "How do MoE architectures use gating networks to route tokens across multiple expert subnetworks?"
+    },
+    {
+      "query_id": "Q030",
+      "query_type": "acronym_heavy",
+      "query": "How do RAG systems combine BM25, DPR and cross-encoder reranking to retrieve evidence for question answering?"
+    },
+    {
+      "query_id": "Q033",
+      "query_type": "multi_topic",
+      "query": "How can knowledge graphs, graph neural networks and large language models work together to answer multi-hop questions?"
+    },
+    {
+      "query_id": "Q035",
+      "query_type": "multi_topic",
+      "query": "How do tokenization, positional information and causal masking jointly shape autoregressive language modelling?"
+    },
+    {
+      "query_id": "Q038",
+      "query_type": "multi_topic",
+      "query": "How do diffusion denoising, classifier-free guidance and text encoders interact in text-to-image generation?"
+    },
+    {
+      "query_id": "Q039",
+      "query_type": "multi_topic",
+      "query": "How do multi-agent reinforcement learning, centralized training and decentralized execution support cooperative behaviour among agents?"
+    }
+  ]
+}

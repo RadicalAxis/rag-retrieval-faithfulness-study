@@ -1,0 +1,262 @@
+{
+  "evaluation": "Final 40-query retrieval benchmark",
+  "annotation_status": "AI-assisted labels manually reviewed by the researcher",
+  "query_count": 40,
+  "judged_query_paper_pairs": 548,
+  "relevance_grade_counts": {
+    "0": 23,
+    "1": 71,
+    "2": 454
+  },
+  "systems": [
+    "BM25",
+    "Dense HNSW",
+    "Hybrid RRF",
+    "Hybrid RRF + Reranker"
+  ],
+  "metrics": {
+    "recall_at_5": "Relevant documents in a system's top 5 divided by all judged relevant documents in that query's pooled annotation set. This is pooled Recall@5, not exhaustive corpus recall.",
+    "mrr_at_5": "Reciprocal rank of the first relevant result in the top 5; zero if none.",
+    "ndcg_at_5": "Graded nDCG@5 using gain=2^relevance_grade-1 and log2(rank+1) discount."
+  },
+  "pooling": {
+    "approach": "Top 5 results from each of four systems, deduplicated within each query.",
+    "limitation": "The judged pool is incomplete: relevant papers outside the four top-5 lists were not judged. Recall therefore refers only to the pooled judged set."
+  },
+  "paired_bootstrap": {
+    "replicates": 2000,
+    "confidence_interval": "95% percentile interval",
+    "seed": 20261227,
+    "interpretation": "A 95% interval excluding zero indicates evidence of a difference under this paired bootstrap analysis; an interval including zero is inconclusive, not proof that systems are equal."
+  },
+  "summary": [
+    {
+      "system": "BM25",
+      "queries": 40,
+      "mean_recall_at_5": 0.3540293713639302,
+      "mean_mrr_at_5": 0.9333333333333333,
+      "mean_ndcg_at_5": 0.7994989453705502
+    },
+    {
+      "system": "Dense HNSW",
+      "queries": 40,
+      "mean_recall_at_5": 0.3853887758483347,
+      "mean_mrr_at_5": 0.9875,
+      "mean_ndcg_at_5": 0.9069857160189994
+    },
+    {
+      "system": "Hybrid RRF",
+      "queries": 40,
+      "mean_recall_at_5": 0.37806554352510235,
+      "mean_mrr_at_5": 1.0,
+      "mean_ndcg_at_5": 0.9100981556128727
+    },
+    {
+      "system": "Hybrid RRF + Reranker",
+      "queries": 40,
+      "mean_recall_at_5": 0.3809151938747527,
+      "mean_mrr_at_5": 1.0,
+      "mean_ndcg_at_5": 0.9073821313359735
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.03135940448440449,
+      "ci_95_low": -0.05691269841269842,
+      "ci_95_high": -0.011973496121933621,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.05416666666666667,
+      "ci_95_low": -0.12083333333333333,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Dense HNSW",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.10748677064844908,
+      "ci_95_low": -0.17174397005970513,
+      "ci_95_high": -0.04902650503114971,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.024036172161172164,
+      "ci_95_low": -0.0444008638930514,
+      "ci_95_high": -0.005101682171994676,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.06666666666666667,
+      "ci_95_low": -0.12916666666666668,
+      "ci_95_high": -0.01666666666666667,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.11059921024232239,
+      "ci_95_low": -0.1618271833513043,
+      "ci_95_high": -0.05976952284511068,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.026885822510822513,
+      "ci_95_low": -0.049135856331168834,
+      "ci_95_high": -0.01046502976190477,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.06666666666666667,
+      "ci_95_low": -0.12916666666666668,
+      "ci_95_high": -0.01666666666666667,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "BM25",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.10788318596542316,
+      "ci_95_low": -0.16174629379963915,
+      "ci_95_high": -0.05723724521594889,
+      "ci_excludes_zero": true,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": 0.007323232323232324,
+      "ci_95_low": 0.0,
+      "ci_95_high": 0.01641414141414142,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.0125,
+      "ci_95_low": -0.0375,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.0031124395938733006,
+      "ci_95_low": -0.03833634231669232,
+      "ci_95_high": 0.028962753987682333,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": 0.0044735819735819745,
+      "ci_95_low": -0.006994949494949491,
+      "ci_95_high": 0.016064491064491062,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": -0.0125,
+      "ci_95_low": -0.0375,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Dense HNSW",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": -0.0003964153169740761,
+      "ci_95_low": -0.04308591498985715,
+      "ci_95_high": 0.038500653801131234,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "recall_at_5",
+      "delta_a_minus_b": -0.00284965034965035,
+      "ci_95_low": -0.016136363636363636,
+      "ci_95_high": 0.008041958041958041,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "mrr_at_5",
+      "delta_a_minus_b": 0.0,
+      "ci_95_low": 0.0,
+      "ci_95_high": 0.0,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    },
+    {
+      "system_a": "Hybrid RRF",
+      "system_b": "Hybrid RRF + Reranker",
+      "metric": "ndcg_at_5",
+      "delta_a_minus_b": 0.0027160242768992245,
+      "ci_95_low": -0.031863215526235986,
+      "ci_95_high": 0.03546710743253959,
+      "ci_excludes_zero": false,
+      "bootstrap_replicates": 2000,
+      "queries_resampled": 40
+    }
+  ]
+}

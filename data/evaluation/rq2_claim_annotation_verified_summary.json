@@ -1,0 +1,89 @@
+{
+  "experiment": "RQ2 claim-level citation-faithfulness assessment",
+  "answers_verified": 20,
+  "claims_reviewed": 133,
+  "annotation_provenance": "AI-assisted first-pass judgements; researcher manually reviewed all 133 claims and agreed with every assessment.",
+  "independent_annotators": 1,
+  "support_metrics": {
+    "grade_2_fully_supported": 130,
+    "grade_1_partially_supported": 3,
+    "grade_0_unsupported": 0,
+    "fully_supported_claim_rate": 0.9774436090225563,
+    "weighted_support_rate_partial_half": 0.9887218045112782
+  },
+  "citation_support_metrics": {
+    "grade_2_directly_supported_by_citation": 129,
+    "grade_1_partial_or_scope_issue": 4,
+    "grade_0_no_citation_support": 0,
+    "direct_citation_support_rate": 0.9699248120300752,
+    "all_cited_ids_valid_for_query_evidence": true
+  },
+  "query_type_metrics": {
+    "direct": {
+      "claims": 36,
+      "support_grade_2": 35,
+      "support_grade_1": 1,
+      "support_grade_0": 0,
+      "fully_supported_rate": 0.9722,
+      "weighted_support_rate_partial_half": 0.9861,
+      "citation_grade_2": 35,
+      "citation_grade_1": 1,
+      "citation_grade_0": 0,
+      "direct_citation_support_rate": 0.9722
+    },
+    "conceptual": {
+      "claims": 34,
+      "support_grade_2": 33,
+      "support_grade_1": 1,
+      "support_grade_0": 0,
+      "fully_supported_rate": 0.9706,
+      "weighted_support_rate_partial_half": 0.9853,
+      "citation_grade_2": 32,
+      "citation_grade_1": 2,
+      "citation_grade_0": 0,
+      "direct_citation_support_rate": 0.9412
+    },
+    "vague": {
+      "claims": 17,
+      "support_grade_2": 16,
+      "support_grade_1": 1,
+      "support_grade_0": 0,
+      "fully_supported_rate": 0.9412,
+      "weighted_support_rate_partial_half": 0.9706,
+      "citation_grade_2": 16,
+      "citation_grade_1": 1,
+      "citation_grade_0": 0,
+      "direct_citation_support_rate": 0.9412
+    },
+    "acronym_heavy": {
+      "claims": 21,
+      "support_grade_2": 21,
+      "support_grade_1": 0,
+      "support_grade_0": 0,
+      "fully_supported_rate": 1.0,
+      "weighted_support_rate_partial_half": 1.0,
+      "citation_grade_2": 21,
+      "citation_grade_1": 0,
+      "citation_grade_0": 0,
+      "direct_citation_support_rate": 1.0
+    },
+    "multi_topic": {
+      "claims": 25,
+      "support_grade_2": 25,
+      "support_grade_1": 0,
+      "support_grade_0": 0,
+      "fully_supported_rate": 1.0,
+      "weighted_support_rate_partial_half": 1.0,
+      "citation_grade_2": 25,
+      "citation_grade_1": 0,
+      "citation_grade_0": 0,
+      "direct_citation_support_rate": 1.0
+    }
+  },
+  "limitations": [
+    "Support is assessed against the exact five abstracts supplied to Gemini, not full papers or external sources.",
+    "Claim segmentation is an operational judgement; compound statements were split into assessable propositions.",
+    "Q001 was used as the single-answer pilot and is included in the 20-query sample; this should be disclosed.",
+    "Researcher agreement with the AI-assisted first pass is manual verification by one researcher, not independent multi-annotator reliability."
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "evaluation_set": "final 40-query set",
+  "query_count": 40,
+  "retrieval_systems": [
+    "bm25",
+    "dense_hnsw",
+    "hybrid_rrf",
+    "hybrid_rrf_reranker"
+  ],
+  "top_k_per_system": 5,
+  "candidate_query_pairs_before_deduplication": 800,
+  "unique_candidate_query_pairs_to_annotate": 548,
+  "duplicate_candidate_appearances_removed": 252,
+  "unique_arxiv_papers_across_all_queries": 545,
+  "random_seed": 20261227,
+  "annotation_policy": "Blind within query; source systems and arXiv IDs excluded from CSV.",
+  "relevance_rubric": {
+    "0": "Not relevant",
+    "1": "Partially relevant",
+    "2": "Directly relevant"
+  },
+  "per_query": {
+    "Q001": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q002": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 11,
+      "duplicate_candidate_appearances_removed": 9
+    },
+    "Q003": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 15,
+      "duplicate_candidate_appearances_removed": 5
+    },
+    "Q004": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 16,
+      "duplicate_candidate_appearances_removed": 4
+    },
+    "Q005": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q006": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q007": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 17,
+      "duplicate_candidate_appearances_removed": 3
+    },
+    "Q008": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 12,
+      "duplicate_candidate_appearances_removed": 8
+    },
+    "Q009": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 12,
+      "duplicate_candidate_appearances_removed": 8
+    },
+    "Q010": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 15,
+      "duplicate_candidate_appearances_removed": 5
+    },
+    "Q011": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 15,
+      "duplicate_candidate_appearances_removed": 5
+    },
+    "Q012": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 10,
+      "duplicate_candidate_appearances_removed": 10
+    },
+    "Q013": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 17,
+      "duplicate_candidate_appearances_removed": 3
+    },
+    "Q014": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q015": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 12,
+      "duplicate_candidate_appearances_removed": 8
+    },
+    "Q016": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q017": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 12,
+      "duplicate_candidate_appearances_removed": 8
+    },
+    "Q018": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q019": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q020": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 15,
+      "duplicate_candidate_appearances_removed": 5
+    },
+    "Q021": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q022": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q023": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q024": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 17,
+      "duplicate_candidate_appearances_removed": 3
+    },
+    "Q025": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q026": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 15,
+      "duplicate_candidate_appearances_removed": 5
+    },
+    "Q027": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 18,
+      "duplicate_candidate_appearances_removed": 2
+    },
+    "Q028": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q029": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 17,
+      "duplicate_candidate_appearances_removed": 3
+    },
+    "Q030": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 12,
+      "duplicate_candidate_appearances_removed": 8
+    },
+    "Q031": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 15,
+      "duplicate_candidate_appearances_removed": 5
+    },
+    "Q032": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 14,
+      "duplicate_candidate_appearances_removed": 6
+    },
+    "Q033": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 15,
+      "duplicate_candidate_appearances_removed": 5
+    },
+    "Q034": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q035": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q036": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 11,
+      "duplicate_candidate_appearances_removed": 9
+    },
+    "Q037": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q038": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 13,
+      "duplicate_candidate_appearances_removed": 7
+    },
+    "Q039": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 10,
+      "duplicate_candidate_appearances_removed": 10
+    },
+    "Q040": {
+      "candidates_before_deduplication": 20,
+      "unique_candidates_to_annotate": 10,
+      "duplicate_candidate_appearances_removed": 10
+    }
+  }
+}

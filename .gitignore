@@ -1,0 +1,27 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Large datasets and derived corpora
+data/raw/
+data/processed/
+
+# Generated embeddings and retrieval indexes
+data/embeddings/
+data/index/
+data/indexes/
+
+# Model files and caches
+models/
+.cache/
+
+# Test and temporary files
+.pytest_cache/
+.mypy_cache/

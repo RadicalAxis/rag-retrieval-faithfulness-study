@@ -1,0 +1,41 @@
+﻿query_id,query_type,query
+Q001,direct,How does knowledge distillation transfer predictive behaviour from a large teacher network to a smaller student network?
+Q002,direct,How do graph neural networks aggregate information from a node's neighbours to update its representation?
+Q003,direct,How does dropout reduce overfitting during the training of deep neural networks?
+Q004,direct,How do diffusion models generate images through a sequence of denoising steps?
+Q005,direct,What role does batch normalization play in stabilizing and accelerating neural network training?
+Q006,direct,How do masked language models learn contextual representations by predicting masked tokens?
+Q007,direct,How does federated learning train a shared model without collecting raw training data centrally?
+Q008,direct,How do adversarial examples cause image classifiers to make incorrect predictions?
+Q009,direct,How does beam search select sequences during neural text generation?
+Q010,direct,How do vision-language models align image features with text representations?
+Q011,conceptual,Why can self-supervised learning produce useful representations when labelled training data is scarce?
+Q012,conceptual,Why can repeated message passing make node representations in a graph neural network become too similar?
+Q013,conceptual,How can highly overparameterized neural networks still generalize to examples they were not trained on?
+Q014,conceptual,Why does a model trained on one data distribution often lose accuracy when evaluated on data from a different distribution?
+Q015,conceptual,How does catastrophic forgetting arise when a neural network learns new tasks sequentially?
+Q016,conceptual,Why can contrastive learning discover semantic structure without requiring class labels?
+Q017,conceptual,How can uncertainty estimation help identify predictions that a machine learning model should not be trusted to make?
+Q018,conceptual,Why can class imbalance lead a classifier to perform well on common classes but poorly on rare classes?
+Q019,conceptual,How can sparse attention reduce the computational cost of processing long input sequences?
+Q020,conceptual,Why can a retrieval-augmented language model still generate claims that are not supported by its retrieved documents?
+Q021,vague,What makes a neural network robust when the input data changes?
+Q022,vague,How can a model adapt to a new task when only a small amount of task-specific data is available?
+Q023,vague,What happens when a model learns shortcuts instead of the underlying task?
+Q024,vague,How should a learning system deal with noisy or incomplete labels?
+Q025,vague,Can a model explain why it made a particular prediction?
+Q026,vague,How can machine learning models become more efficient without losing too much accuracy?
+Q027,acronym_heavy,How do DPO and PPO differ when optimizing LLM behaviour using human preference data?
+Q028,acronym_heavy,How do MoE architectures use gating networks to route tokens across multiple expert subnetworks?
+Q029,acronym_heavy,How do CLIP-style contrastive objectives align ViT image embeddings with text-encoder embeddings?
+Q030,acronym_heavy,"How do RAG systems combine BM25, DPR and cross-encoder reranking to retrieve evidence for question answering?"
+Q031,acronym_heavy,"How do GCN, GAT and GraphSAGE differ in the message-passing operations used to update node representations?"
+Q032,acronym_heavy,"How does SAM, the Segment Anything Model, use prompts to perform image segmentation on unfamiliar objects?"
+Q033,multi_topic,"How can knowledge graphs, graph neural networks and large language models work together to answer multi-hop questions?"
+Q034,multi_topic,"How do data augmentation, domain adaptation and self-supervised pretraining improve image recognition when training and test images differ?"
+Q035,multi_topic,"How do tokenization, positional information and causal masking jointly shape autoregressive language modelling?"
+Q036,multi_topic,"How do retrieval depth, cross-encoder reranking and context-window size affect the quality of retrieval-augmented generation?"
+Q037,multi_topic,"How do pruning, quantization and knowledge distillation trade off model size, inference latency and predictive accuracy?"
+Q038,multi_topic,"How do diffusion denoising, classifier-free guidance and text encoders interact in text-to-image generation?"
+Q039,multi_topic,"How do multi-agent reinforcement learning, centralized training and decentralized execution support cooperative behaviour among agents?"
+Q040,multi_topic,"How do neural radiance fields, 3D Gaussian splatting and novel-view synthesis approaches reconstruct a 3D scene from images?"
